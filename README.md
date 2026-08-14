@@ -3,6 +3,9 @@ These are a desk shelf and pencilcup for my rolling desk. I made the shelf becau
 
 <img width="2016" height="1512" alt="IMG_2200" src="https://github.com/user-attachments/assets/d5413101-7baa-432f-b2e8-c185571211a3" />
 
+
+BOM: PETG Filament
+
 Onshape Links:
 
 Pencilcup: https://cad.onshape.com/documents/ef636ed9cb42e826bd5fee04/w/3a2ce1abf53f6152d0fe98f4/e/e139751b9c5daacaa7006c08
